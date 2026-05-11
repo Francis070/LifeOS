@@ -1,6 +1,21 @@
 const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxqLve9tzZ-fSBgAnvJjjx1os-igfIbKdmpTX-BQTirylIOwupDYJwhBrQJs6pCCNHl/exec';
 let charts = {};
 
+function toggleMobileMenu() {
+    const menu = document.getElementById('mobile-menu');
+    const icon = document.getElementById('menu-icon');
+    
+    if (menu.classList.contains('hidden')) {
+        menu.classList.remove('hidden');
+        // Change icon to 'X' (close)
+        icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>';
+    } else {
+        menu.classList.add('hidden');
+        // Change icon back to Hamburger
+        icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>';
+    }
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     initAllCharts();
     fetchDataFromSheet();
