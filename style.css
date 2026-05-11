@@ -82,3 +82,24 @@ input[type="checkbox"] {
 .tab-content.active {
     display: block !important;
 }
+
+canvas {
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: 300px;
+}
+
+/* Fix for horizontal scroll on mobile grids */
+.grid {
+    width: 100%;
+}
+
+/* Adjust card padding for mobile */
+@media (max-width: 640px) {
+    .card {
+        padding: 1rem;
+    }
+    h2 {
+        font-size: 1.5rem;
+    }
+}
