@@ -1,0 +1,101 @@
+Prompt 1 - 
+
+You are the tech master and I want you to create a new project for me.
+
+The project is Life Tracker for next 10 years, in which I will be able to set my target of what I want to become in next 10 years. The target will cover almost all the important areas of an individuals life like, health, wealth, Marriage, Physique, Travel, daily Routine, new business to create Business, Technology, Investments, Food, mental health.
+According to the target, I would like the application to create default trackers with the expected numbers to achieve the goal.
+I want you to create a responsive web application with proper tabs present (Health Tracker, Expense Tracker, Side Hustle Progress Tracker, Tech Upgrade Tracker and everything.) In each tracker I need the relevant information that I need to put already present in the tracker, and this will be very detailed for each tracker. The home page will be the analytics dashboard where I will be able to check in which leg of life I am progressing and will I achieve my target or not? I will have an option to create a new tracker, name it and assign fields to be tracker for the particular tracker.
+For each date I would want you to create a new record in the google sheet date wise. Please create this project for me.
+The frontend should look sleek and professional.
+All the functionalities should work accordingly.
+
+
+
+prompt 2 - 
+
+The design is great, The dashboard is great. Please give me a project folder where the files for css, html and js will be different so the maintainance of the code is very easy for me.
+I need you to do the below for me.
+1 - keep the same design. But add/edit more KPIs
+    a - Wealth Milestone, here the sum of all the investments, asset costs, savings will be present. There will be 2 things, first a form ("Wealth info" form which will be an additional tab) where all the values of different fields will be present of whose value only I know, like PPF investment, SIP, asset valuation. The second will be a tracker "Expense tracker" where I will have fields like Money credited today, money debited today, money given as loan...
+    b - The KPI will have the additional values of all these numbers.
+    c - I need a line chart as well which whill show the monthly expenses using the above information.
+2 - Health KPI
+    a - I need a KPI that has my BMI, color red if I am overweight, green if normal and yellow if underweight.
+    b - The Values to calculate the BMI will be present in the Health Tracker, will other fields like total water consumed today(numeric input), did exercise or not(boolean input), and many more.
+3 - The app should be able to call the google sheet to read data from it and write as well. 
+
+
+
+prompt 3 - 
+
+important fields to be added.
+
+In Dashbord (Distribute the dashboard in Financial Tracker and Health Tracker)
+Finance Tracker Metrics
+    1 - liquid funds (KPI like Total Net Worth)
+    2 - emergency fund (KPI like Total Net Worth)
+    3 - Savings (graph with expected and current going on) (x-axis=months, y-axis=amount)
+    4 - Investments ( graph with current vs expected) (x-axis=months, y-axis=amount)
+    5 - Expenditure (expected vs current graph) (x-axis=months, y-axis=amount)
+    6 - how fast I am going towards target (2 line charts in the same graph one will be already mapped according to the target and the current ongoing one) (x-axis=months, y-axis=amount)
+    7 - Pie chart that will have the distribution of total net worth (distribution among investment, ppf, epf, sip, stocks...)
+
+Health Tracker Metrics
+    1 - Graph of target weight vs current weight (x-axis=month wise, y-axis= weight )
+    2 - Mood tracker day-wise. (line chart as well, mood 1(bad), 2(moderate), 3(fine), 4(good), 5(best)) (x-axis = date, y-axis=mood)
+    3 - sleep durations (line chart) (x-axis=date, y-axis=hours)
+    4 - body fat% (month wise) (x-axis=month-year combo, y-axis=percentage integer)
+    5 - muscle mass (month wise) (x-axis=month-year combo, y-axis=percentage integer)
+
+Target Tab
+Target goals (1 year,  3 years, 5 years, 7 years, 10 years )
+    a - This form will include the target for both health and wealth.
+    b - for health 
+        i - it will ask the targetted weight
+        ii - body fat %
+        iii - muscle mass
+        iv - blood cholestrol
+        v - all other body check parameters
+    c - for expenses
+        i - expected corpus
+        ii - investments
+        iii - emergency funds
+        iv - savings
+        v - stocks
+        vi - sips
+
+Current State Tab
+1 - There will be a current state form as well, where the exact same fields will be present as there were in point Target Tab to access the current state. I want to compare the graphs target that is already plotted vs the current graph that is getting generated every day.
+
+Regular tracker
+In health (Health Hub)- 
+    Regular Routine
+    1 - drank water in liters
+    2 - Sleep
+    3 - 10k steps
+    4 - screen time
+    5 - are you sick?
+    6 - Feeling tired?
+    7 - body fat %
+    8 - body water content
+
+    Excercise (Wealth & Asset)
+    1 - Pushups (reps & sets)
+    2 - Squats (reps & sets)
+    3 - pistol squats (reps & sets)
+    4 - cardio (mins)
+    5 - crunches (reps & sets)
+    6 - russian twists (reps & sets)
+
+In expense
+    1 - Credit
+    2 - debit
+    3 - loan paid
+    4 - loan given
+    5 - stocks
+    6 - sips
+    7 - ppf
+    8 - epf
+    9 - gold bonds
+    10 - real estate
+    11 - crypto
